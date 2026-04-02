@@ -1,0 +1,37 @@
+name: Postar Carrossel Instagram
+
+on:
+  schedule:
+    # 6h BRT = 9h UTC | 15h BRT = 18h UTC
+    - cron: '0 9 * * *'
+    - cron: '0 18 * * *'
+  workflow_dispatch: # permite rodar manualmente
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install dependencies
+        run: npm install instagram-private-api
+
+      - name: Postar carrossel
+        env:
+          IG_USERNAME: ${{ secrets.IG_USERNAME }}
+          IG_PASSWORD: ${{ secrets.IG_PASSWORD }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node post-carousel.js

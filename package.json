@@ -1,0 +1,12 @@
+{
+  "name": "instagram-carrosseis",
+  "version": "1.0.0",
+  "description": "Postagem automatica de carrosseis no Instagram",
+  "main": "post-carousel.js",
+  "scripts": {
+    "post": "node post-carousel.js"
+  },
+  "dependencies": {
+    "instagram-private-api": "^1.46.1"
+  }
+}
