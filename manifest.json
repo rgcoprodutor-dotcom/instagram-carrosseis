@@ -1,0 +1,23 @@
+{
+  "next_carousel": 3,
+  "carousels": {
+    "3": {"name": "Carrossel #003", "slides": 7, "posted": false},
+    "4": {"name": "Carrossel #004", "slides": 7, "posted": false},
+    "5": {"name": "Carrossel #005", "slides": 7, "posted": false},
+    "6": {"name": "Carrossel #006", "slides": 7, "posted": false},
+    "7": {"name": "Carrossel #007", "slides": 7, "posted": false},
+    "8": {"name": "Carrossel #008", "slides": 7, "posted": false},
+    "9": {"name": "Carrossel #009", "slides": 7, "posted": false},
+    "10": {"name": "Carrossel #010", "slides": 7, "posted": false},
+    "11": {"name": "Carrossel #011", "slides": 7, "posted": false},
+    "12": {"name": "Carrossel #012", "slides": 7, "posted": false},
+    "13": {"name": "Carrossel #013", "slides": 7, "posted": false},
+    "14": {"name": "Carrossel #014", "slides": 7, "posted": false}
+  },
+  "instagram_account_id": "",
+  "access_token": "",
+  "telegram_token": "8763843153:AAF6ImcXKlC5_tJiLoJYGtRgPccM4yymNSc",
+  "telegram_chat": "7163791255",
+  "github_repo": "rgcoprodutor-dotcom/instagram-carrosseis",
+  "image_base_url": "https://raw.githubusercontent.com/rgcoprodutor-dotcom/instagram-carrosseis/main/queue"
+}
